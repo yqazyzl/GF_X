@@ -1,4 +1,4 @@
-﻿#	TestTable														
+#	TestTable														
 #	ID		StringArr	EnumValue	Vec3	Vec3Int	Vec2	Vec2Arr	Vec4Arr	Vec3Arr	BoolArr	Float2DArr	Bool2DArr	BoolValue	DateTimeValue
 #	int		string[]	enum	Vector3	Vector3Int	Vector2	Vector2[]	Vector4[]	Vector3[]	bool[]	float[][]	bool[][]	bool	DateTime
 #		备注	请添加字段, 字段名首字母大写												
