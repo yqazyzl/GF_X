@@ -1,12 +1,57 @@
+# Unity-generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ee]xported[Oo]bj/
+/.gradle/
+/Test_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# IDE-generated files and personal settings
+/.vs/
+/.vscode/
+/.idea/
+/.consulo/
+/.vsconfig
+/*.csproj
+/*.sln
+/*.suo
+/*.tmp
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+/*.pidb.meta
+/*.pdb.meta
+/*.mdb.meta
+
+# Builds and exported packages
+/[Bb]uild/
+/[Bb]uilds/
+/*.apk
+/*.aab
+/*.unitypackage
+/*.app
+
+# Crash reports and operating-system files
+/sysinfo.txt
+/crashlytics-build.properties
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# HybridCLR-generated data
 /HybridCLRData/AssembliesPostIl2CppStrip
 /HybridCLRData/HotUpdateDlls
 /HybridCLRData/LocalIl2CppData
-/Test_BackUpThisFolder_ButDontShipItWithYourGame
-/Library
-/Logs
-/obj
-/.vs
-/Temp
 /HybridCLRData/LocalIl2CppData-WindowsEditor
 /Assets/GUI PRO Kit - Casual Game/PSD
 /Assets/GUI PRO Kit - Casual Game/Scenes
